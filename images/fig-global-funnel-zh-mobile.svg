@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 780" width="420" height="780" role="img" font-family='"Noto Sans TC", "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", sans-serif'>
+  <title>全球與台灣 AI 擴散漏斗與口徑分界（手機版）</title>
+  <desc>手機直式對照微軟個人普及與職場使用者指標及 McKinsey 全球企業收斂漏斗，標示母體口徑切換界線。</desc>
+  <rect width="420" height="780" rx="12" fill="#faf8f4"/>
+  <text x="16" y="33" font-size="18" font-weight="700" fill="#1a2b44" text-anchor="start">全球與台灣 AI 擴散漏斗與口徑分界</text>
+  <text x="16" y="56" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start"><tspan x="16" dy="0">個人接觸跑在前方，企業常規採用、財務回報與</tspan><tspan x="16" dy="16">高績效贏家逐層收斂</tspan></text>
+  <rect x="16" y="86" width="388" height="224" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <rect x="16" y="86" width="388" height="4" rx="2" fill="#b45309"/>
+  <text x="28" y="109" font-size="12" font-weight="700" fill="#92400e" text-anchor="start">口徑 A｜15–64 歲個人普及與職場使用者（微軟 2026）</text>
+  <rect x="28" y="120" width="364" height="52" rx="8" fill="#fbf4e9" stroke="#e6cfa8" stroke-width="1"/>
+  <text x="40" y="141" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">台灣個人 AI 使用率</text>
+  <text x="380" y="142" font-size="17" font-weight="700" fill="#b45309" text-anchor="end">33.8%</text>
+  <text x="40" y="163" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">全球 #19（美國 33.0%；全球均值 18.8%）</text>
+  <rect x="28" y="180" width="364" height="52" rx="8" fill="#eef6f5" stroke="#b8dad6" stroke-width="1"/>
+  <text x="40" y="201" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">全球南北擴散差距</text>
+  <text x="380" y="202" font-size="17" font-weight="700" fill="#0f766e" text-anchor="end">12.6 個百分點</text>
+  <text x="40" y="223" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">北方 28.8% vs 南方 16.2%（Q2 2026）</text>
+  <rect x="28" y="240" width="364" height="52" rx="8" fill="#eff2f6" stroke="#cfd7e3" stroke-width="1"/>
+  <text x="40" y="261" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">台灣前瞻知識工作者</text>
+  <text x="380" y="262" font-size="17" font-weight="700" fill="#1a2b44" text-anchor="end">22%</text>
+  <text x="40" y="283" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">分母限已用 AI 者；清晰企業策略僅 17%</text>
+  <rect x="16" y="322" width="388" height="42" rx="10" fill="#fdf2ed" stroke="#92400e" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="210" y="339" font-size="11.5" font-weight="700" fill="#9a3412" text-anchor="middle"><tspan x="210" dy="0">口徑分界：上方為個人／職場使用廣度；</tspan><tspan x="210" dy="16">下方切換為 McKinsey 全球企業樣本（n=1,719 跨 97 國）</tspan></text>
+  <rect x="16" y="376" width="388" height="354" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <rect x="16" y="376" width="388" height="4" rx="2" fill="#1a2b44"/>
+  <text x="28" y="398" font-size="12" font-weight="700" fill="#1a2b44" text-anchor="start"><tspan x="28" dy="0">口徑 B｜全球企業價值收斂漏斗</tspan><tspan x="28" dy="16">（McKinsey 2026，非台灣單獨樣本）</tspan></text>
+  <rect x="28" y="428" width="364" height="66" rx="8" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <text x="40" y="450" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">業務常規使用 AI</text>
+  <text x="380" y="450" font-size="17" font-weight="700" fill="#1a2b44" text-anchor="end">89%</text>
+  <rect x="40" y="458" width="340" height="8" rx="4" fill="#ece6d8"/>
+  <rect x="40" y="458" width="303" height="8" rx="4" fill="#1a2b44"/>
+  <text x="40" y="484" font-size="11" font-weight="400" fill="#5f5b54" text-anchor="start">至少一項功能常規用；員工個人效率提升 80%</text>
+  <rect x="28" y="502" width="364" height="66" rx="8" fill="#f7f3eb" stroke="#e4dfd6" stroke-width="1"/>
+  <text x="40" y="524" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">跨企業規模化推進</text>
+  <text x="380" y="524" font-size="17" font-weight="700" fill="#0f766e" text-anchor="end">44%</text>
+  <rect x="40" y="532" width="340" height="8" rx="4" fill="#ece6d8"/>
+  <rect x="40" y="532" width="150" height="8" rx="4" fill="#0f766e"/>
+  <text x="40" y="558" font-size="11" font-weight="400" fill="#5f5b54" text-anchor="start">營收 10 億美元以上代理規模化 40% vs 較小企業 22%</text>
+  <rect x="28" y="576" width="364" height="66" rx="8" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <text x="40" y="598" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">認列 EBIT 利潤貢獻</text>
+  <text x="380" y="598" font-size="17" font-weight="700" fill="#b45309" text-anchor="end">37%</text>
+  <rect x="40" y="606" width="340" height="8" rx="4" fill="#ece6d8"/>
+  <rect x="40" y="606" width="126" height="8" rx="4" fill="#b45309"/>
+  <text x="40" y="632" font-size="11" font-weight="400" fill="#5f5b54" text-anchor="start">約與去年持平；常規用受訪者 20% 受 Token 等成本限制</text>
+  <rect x="28" y="650" width="364" height="66" rx="8" fill="#f7f3eb" stroke="#e4dfd6" stroke-width="1"/>
+  <text x="40" y="672" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">AI 高績效贏家</text>
+  <text x="380" y="672" font-size="17" font-weight="700" fill="#9a3412" text-anchor="end">6%</text>
+  <rect x="40" y="680" width="340" height="8" rx="4" fill="#ece6d8"/>
+  <rect x="40" y="680" width="20" height="8" rx="4" fill="#9a3412"/>
+  <text x="40" y="706" font-size="11" font-weight="400" fill="#5f5b54" text-anchor="start">連兩年停滯約 6%；對照台灣 AIF 核心整合僅 6.6%</text>
+  <text x="16" y="749" font-size="11" font-weight="400" fill="#5f5b54" text-anchor="start"><tspan x="16" dy="0">來源：微軟 Q2 2026（Windows 裝置遙測基底）、</tspan><tspan x="16" dy="16">WTI 2026、McKinsey 2026 與 AIF 2026</tspan></text>
+</svg>

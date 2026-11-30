@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family='"Noto Sans TC", "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", sans-serif'>
+  <title>台灣三層 AI 擴散與調查口徑對照</title>
+  <desc>對照台灣個人端、企業 M 型五種不同母體調查結果與公部門法制算力地基現況。</desc>
+  <rect width="960" height="540" rx="12" fill="#faf8f4"/>
+  <text x="28" y="34" font-size="21" font-weight="700" fill="#1a2b44" text-anchor="start">台灣三層 AI 擴散與調查口徑對照</text>
+  <text x="28" y="59" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="start">個人、企業五種母體切面與公部門基準各具邊界，不可跨列直接比較</text>
+  <rect x="28" y="72" width="904" height="78" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <rect x="28" y="72" width="6" height="78" rx="3" fill="#b45309"/>
+  <text x="44" y="92" font-size="12.5" font-weight="700" fill="#92400e" text-anchor="start">第一層｜個人與職場端（快速超前）</text>
+  <rect x="44" y="99" width="430" height="43" rx="6" fill="#fbf4e9" stroke="#e6cfa8" stroke-width="1"/>
+  <text x="56" y="116" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">15–64 歲個人普及</text>
+  <text x="56" y="135" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">微軟 Q2 2026 全球 #19（Windows 遙測起點）</text>
+  <text x="460" y="128" font-size="21" font-weight="700" fill="#b45309" text-anchor="end">33.8%</text>
+  <rect x="486" y="99" width="430" height="43" rx="6" fill="#eef6f5" stroke="#b8dad6" stroke-width="1"/>
+  <text x="498" y="116" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">知識工作者前瞻佔比</text>
+  <text x="498" y="135" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">微軟 WTI 限已用 AI 者（僅 17% 認同清晰策略）</text>
+  <text x="902" y="128" font-size="21" font-weight="700" fill="#0f766e" text-anchor="end">22%</text>
+  <rect x="28" y="160" width="904" height="238" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <rect x="28" y="160" width="6" height="238" rx="3" fill="#0f766e"/>
+  <text x="44" y="181" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">第二層｜企業端 M 型切面（五份報告、五種母體）</text>
+  <rect x="44" y="189" width="872" height="36" rx="6" fill="#fffdf9"/>
+  <text x="56" y="212" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">中企署白皮書（10–199 人，n=1,207）</text>
+  <rect x="348" y="200" width="200" height="14" rx="4" fill="#ece6d8"/>
+  <rect x="348" y="200" width="14.8" height="14" rx="4" fill="#5f5b54"/>
+  <text x="560" y="213" font-size="14.5" font-weight="700" fill="#5f5b54" text-anchor="start">7.4%</text>
+  <text x="622" y="212" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">已導入含規劃中；排除 10 人以下微型企業</text>
+  <rect x="44" y="230" width="872" height="36" rx="6" fill="#f7f3eb"/>
+  <text x="56" y="253" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">商發署商業服務業（公開未揭露 N）</text>
+  <rect x="348" y="241" width="200" height="14" rx="4" fill="#ece6d8"/>
+  <rect x="348" y="241" width="71.6" height="14" rx="4" fill="#b45309"/>
+  <text x="560" y="254" font-size="14.5" font-weight="700" fill="#b45309" text-anchor="start">35.8%</text>
+  <text x="622" y="253" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">12.7% 規模化投預算＋23.1% 免費或試用</text>
+  <rect x="44" y="271" width="872" height="36" rx="6" fill="#fffdf9"/>
+  <text x="56" y="294" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">AIF 會員群調查（n=228，ICT 38.2%）</text>
+  <rect x="348" y="282" width="200" height="14" rx="4" fill="#ece6d8"/>
+  <rect x="348" y="282" width="95.6" height="14" rx="4" fill="#92400e"/>
+  <text x="560" y="295" font-size="14.5" font-weight="700" fill="#92400e" text-anchor="start">47.8%</text>
+  <text x="622" y="294" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">Ready+Scaling 合計；僅 6.6% 核心流程整合</text>
+  <rect x="44" y="312" width="872" height="36" rx="6" fill="#f7f3eb"/>
+  <text x="56" y="335" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">鄧白氏 Q4 動能（台灣子樣本 N 未公開）</text>
+  <rect x="348" y="323" width="200" height="14" rx="4" fill="#ece6d8"/>
+  <rect x="348" y="323" width="156.0" height="14" rx="4" fill="#1a2b44"/>
+  <text x="560" y="336" font-size="14.5" font-weight="700" fill="#1a2b44" text-anchor="start">78%</text>
+  <text x="622" y="335" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">跨過規劃試行；僅 9% 資料完全準備就緒</text>
+  <rect x="44" y="353" width="872" height="36" rx="6" fill="#fffdf9"/>
+  <text x="56" y="376" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">金管會金融業普查（n=383 全母體）</text>
+  <rect x="348" y="364" width="200" height="14" rx="4" fill="#ece6d8"/>
+  <rect x="348" y="364" width="86.0" height="14" rx="4" fill="#0f766e"/>
+  <text x="560" y="377" font-size="14.5" font-weight="700" fill="#0f766e" text-anchor="start">43%</text>
+  <text x="622" y="376" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">本國銀行高達 87%；33 家啟動代理式 AI</text>
+  <rect x="28" y="408" width="904" height="102" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
+  <rect x="28" y="408" width="6" height="102" rx="3" fill="#1a2b44"/>
+  <text x="44" y="430" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">第三層｜公部門（地基剛立好）</text>
+  <rect x="672" y="413" width="244" height="24" rx="12" fill="#fdf2ed" stroke="#e8b8a4" stroke-width="1"/>
+  <text x="794" y="429" font-size="12" font-weight="700" fill="#9a3412" text-anchor="middle">公開官方資料未見統一導入率</text>
+  <rect x="44" y="444" width="210" height="56" rx="8" fill="#eff2f6" stroke="#cfd7e3" stroke-width="1"/>
+  <text x="149.0" y="467" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="middle">法制與風險框架</text>
+  <text x="149.0" y="488" font-size="10" font-weight="400" fill="#5f5b54" text-anchor="middle">1 月基本法施行、7 月風險框架</text>
+  <rect x="265" y="444" width="210" height="56" rx="8" fill="#eff2f6" stroke="#cfd7e3" stroke-width="1"/>
+  <text x="370.0" y="467" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="middle">15MW 主權算力</text>
+  <text x="370.0" y="488" font-size="10" font-weight="400" fill="#5f5b54" text-anchor="middle">南科國網啟用、Top500 入榜台數第 10</text>
+  <rect x="486" y="444" width="210" height="56" rx="8" fill="#eff2f6" stroke="#cfd7e3" stroke-width="1"/>
+  <text x="591.0" y="467" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="middle">24 億 tokens 語料</text>
+  <text x="591.0" y="488" font-size="10" font-weight="400" fill="#5f5b54" text-anchor="middle">逾 200 機關投入、AIEC 203 評測</text>
+  <rect x="707" y="444" width="210" height="56" rx="8" fill="#eff2f6" stroke="#cfd7e3" stroke-width="1"/>
+  <text x="812.0" y="467" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="middle">TryAI ＞30 機關</text>
+  <text x="812.0" y="488" font-size="10" font-weight="400" fill="#5f5b54" text-anchor="middle">合規沙盒先試後買、銜接共同供應契約分類</text>
+  <text x="28" y="527" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">來源：微軟、中企署、商發署、AIF、鄧白氏、金管會及中央部會（截至 2026-11-30）</text>
+</svg>
