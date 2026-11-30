@@ -10,39 +10,43 @@
   <rect x="44" y="112" width="436" height="86" rx="8" fill="#f7f3eb" stroke="#e4dfd6" stroke-width="1"/>
   <text x="56" y="137" font-size="13.5" font-weight="700" fill="#1a2b44" text-anchor="start">卡點 1｜資料數位化、未達加值</text>
   <text x="468" y="137" font-size="15.5" font-weight="700" fill="#0f766e" text-anchor="end">90.1% → 15.3%</text>
-  <rect x="56" y="148" width="412" height="10" rx="5" fill="#ece6d8"/>
-  <rect x="56" y="148" width="371.2" height="10" rx="5" fill="#cfd7e3"/>
-  <rect x="56" y="148" width="63.0" height="10" rx="5" fill="#0f766e"/>
-  <text x="56" y="180" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">中企 90.1% 營運資料已數位化，僅 15.3% 達加值分析</text>
+  <rect x="56" y="148" width="412" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="56" y="148" width="371.2" height="10" rx="5.0" fill="#cfd7e3"/>
+  <rect x="56" y="148" width="63.0" height="10" rx="5.0" fill="#0f766e"/>
+  <text x="56" y="176" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start"><tspan x="56" dy="0">中企：已數位化企業中 90.1% 大部分關鍵資料已數位化，</tspan><tspan x="56" dy="16">僅 15.3% 達加值分析</tspan></text>
   <rect x="44" y="208" width="436" height="86" rx="8" fill="#f7f3eb" stroke="#e4dfd6" stroke-width="1"/>
   <text x="56" y="233" font-size="13.5" font-weight="700" fill="#1a2b44" text-anchor="start">卡點 2｜缺策略也缺專責人才</text>
   <text x="468" y="233" font-size="15.5" font-weight="700" fill="#b45309" text-anchor="end">88.1% / 84.5%</text>
-  <rect x="56" y="244" width="412" height="10" rx="5" fill="#ece6d8"/>
-  <rect x="56" y="244" width="363.0" height="10" rx="5" fill="#cfd7e3"/>
-  <rect x="56" y="244" width="348.1" height="10" rx="5" fill="#b45309"/>
-  <text x="56" y="276" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">中企 88.1% 無 AI 策略、84.5% 無人才（63.9% 無需求）</text>
+  <rect x="56" y="244" width="200.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="56" y="244" width="176.2" height="10" rx="5.0" fill="#b45309"/>
+  <rect x="268.0" y="244" width="200.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="268.0" y="244" width="169.0" height="10" rx="5.0" fill="#b45309"/>
+  <text x="56" y="272" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start"><tspan x="56" dy="0">中企 88.1% 無 AI 策略、84.5% 無人才（63.9% 尚無明確應用需求）</tspan></text>
   <rect x="44" y="304" width="436" height="86" rx="8" fill="#f7f3eb" stroke="#e4dfd6" stroke-width="1"/>
   <text x="56" y="329" font-size="13.5" font-weight="700" fill="#1a2b44" text-anchor="start">卡點 3｜員工私用、管控視野脫鉤</text>
-  <text x="468" y="329" font-size="15.5" font-weight="700" fill="#9a3412" text-anchor="end">61.8% Shadow AI</text>
-  <rect x="56" y="340" width="412" height="10" rx="5" fill="#ece6d8"/>
-  <rect x="56" y="340" width="342.0" height="10" rx="5" fill="#cfd7e3"/>
-  <rect x="56" y="340" width="254.6" height="10" rx="5" fill="#9a3412"/>
-  <text x="56" y="372" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">AIF 樣本 83% 曾用 AI，全體 61.8% 脫離管控</text>
+  <text x="468" y="329" font-size="15.5" font-weight="700" fill="#9a3412" text-anchor="end">83% / 61.8%</text>
+  <rect x="56" y="340" width="200.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="56" y="340" width="166.0" height="10" rx="5.0" fill="#9a3412"/>
+  <rect x="268.0" y="340" width="200.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="268.0" y="340" width="123.6" height="10" rx="5.0" fill="#9a3412"/>
+  <text x="56" y="368" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start"><tspan x="56" dy="0">AIF 樣本 83% 曾用 AI，全體 61.8% 脫離管控</tspan></text>
   <rect x="44" y="400" width="436" height="86" rx="8" fill="#f7f3eb" stroke="#e4dfd6" stroke-width="1"/>
   <text x="56" y="425" font-size="13.5" font-weight="700" fill="#1a2b44" text-anchor="start">卡點 4｜表層試行多、核心整合少</text>
-  <text x="468" y="425" font-size="15.5" font-weight="700" fill="#1a2b44" text-anchor="end">47.8% → 6.6%</text>
-  <rect x="56" y="436" width="412" height="10" rx="5" fill="#ece6d8"/>
-  <rect x="56" y="436" width="196.9" height="10" rx="5" fill="#cfd7e3"/>
-  <rect x="56" y="436" width="27.2" height="10" rx="5" fill="#1a2b44"/>
-  <text x="56" y="468" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">AIF 47.8% 屬 Ready+Scaling，僅 6.6% 進核心常規流程</text>
+  <text x="468" y="425" font-size="15.5" font-weight="700" fill="#1a2b44" text-anchor="end">47.8% / 6.6%</text>
+  <rect x="56" y="436" width="200.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="56" y="436" width="95.6" height="10" rx="5.0" fill="#1a2b44"/>
+  <rect x="268.0" y="436" width="200.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="268.0" y="436" width="13.2" height="10" rx="5.0" fill="#1a2b44"/>
+  <text x="56" y="464" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start"><tspan x="56" dy="0">AIF 47.8% 屬 Ready+Scaling，僅 6.6% 進核心常規流程</tspan></text>
   <rect x="510" y="74" width="422" height="432" rx="12" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
   <rect x="510" y="74" width="422" height="4" rx="2" fill="#0f766e"/>
-  <text x="526" y="98" font-size="14" font-weight="700" fill="#1a2b44" text-anchor="start">斷層二｜資料就緒決定投資回報（鄧白氏 Q4）</text>
+  <text x="526" y="98" font-size="14" font-weight="700" fill="#1a2b44" text-anchor="start">斷層二｜資料就緒與投資回報高度相關（鄧白氏 Q4）</text>
   <rect x="526" y="112" width="390" height="82" rx="8" fill="#fbf4e9" stroke="#e6cfa8" stroke-width="1"/>
   <text x="542" y="138" font-size="14.5" font-weight="700" fill="#92400e" text-anchor="start">78% 跨過規劃試行，僅 9% 資料完全就緒</text>
-  <rect x="542" y="150" width="358" height="10" rx="5" fill="#ece6d8"/>
-  <rect x="542" y="150" width="279.2" height="10" rx="5" fill="#e6cfa8"/>
-  <rect x="542" y="150" width="32.2" height="10" rx="5" fill="#0f766e"/>
+  <rect x="542" y="150" width="173.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="542" y="150" width="134.9" height="10" rx="5.0" fill="#b45309"/>
+  <rect x="727.0" y="150" width="173.0" height="10" rx="5.0" fill="#ece6d8"/>
+  <rect x="727.0" y="150" width="15.6" height="10" rx="5.0" fill="#0f766e"/>
   <text x="542" y="181" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">57% 企業仍卡在部分、低度或尚未就緒階段</text>
   <rect x="526" y="206" width="390" height="212" rx="8" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
   <text x="542" y="232" font-size="13.5" font-weight="700" fill="#1a2b44" text-anchor="start">近 6 倍 ROI 剪刀差（整體僅 27% 獲廣泛或顯著回報）</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family='"Noto Sans TC", "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", sans-serif'>
   <title>台灣三層 AI 擴散與調查口徑對照</title>
-  <desc>對照台灣個人端、企業 M 型五種不同母體調查結果與公部門法制算力地基現況。</desc>
+  <desc>對照台灣個人端、企業五種不同母體調查結果與公部門法制算力地基現況。</desc>
   <rect width="960" height="540" rx="12" fill="#faf8f4"/>
   <text x="28" y="34" font-size="21" font-weight="700" fill="#1a2b44" text-anchor="start">台灣三層 AI 擴散與調查口徑對照</text>
   <text x="28" y="59" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="start">個人、企業五種母體切面與公部門基準各具邊界，不可跨列直接比較</text>
@@ -13,41 +13,36 @@
   <text x="460" y="128" font-size="21" font-weight="700" fill="#b45309" text-anchor="end">33.8%</text>
   <rect x="486" y="99" width="430" height="43" rx="6" fill="#eef6f5" stroke="#b8dad6" stroke-width="1"/>
   <text x="498" y="116" font-size="13" font-weight="700" fill="#1a2b44" text-anchor="start">知識工作者前瞻佔比</text>
-  <text x="498" y="135" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">微軟 WTI 限已用 AI 者（僅 17% 認同清晰策略）</text>
+  <text x="498" y="135" font-size="11.5" font-weight="400" fill="#5f5b54" text-anchor="start">WTI 限已用 AI 者（僅 17% 認為組織有清晰策略）</text>
   <text x="902" y="128" font-size="21" font-weight="700" fill="#0f766e" text-anchor="end">22%</text>
   <rect x="28" y="160" width="904" height="238" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
   <rect x="28" y="160" width="6" height="238" rx="3" fill="#0f766e"/>
-  <text x="44" y="181" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">第二層｜企業端 M 型切面（五份報告、五種母體）</text>
+  <text x="44" y="181" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">第二層｜企業端切面（四份企業調查＋一份金融業普查）</text>
   <rect x="44" y="189" width="872" height="36" rx="6" fill="#fffdf9"/>
-  <text x="56" y="212" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">中企署白皮書（10–199 人，n=1,207）</text>
-  <rect x="348" y="200" width="200" height="14" rx="4" fill="#ece6d8"/>
-  <rect x="348" y="200" width="14.8" height="14" rx="4" fill="#5f5b54"/>
-  <text x="560" y="213" font-size="14.5" font-weight="700" fill="#5f5b54" text-anchor="start">7.4%</text>
-  <text x="622" y="212" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">已導入含規劃中；排除 10 人以下微型企業</text>
+  <text x="56" y="212" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">中企署白皮書（n=1,207）</text>
+  <text x="278" y="212" font-size="12" font-weight="400" fill="#0f766e" text-anchor="start">母體：10–199 人中小企業</text>
+  <text x="540" y="213" font-size="14.5" font-weight="700" fill="#5f5b54" text-anchor="start">7.4%</text>
+  <text x="600" y="212" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">已導入含規劃中；排除 10 人以下微型企業</text>
   <rect x="44" y="230" width="872" height="36" rx="6" fill="#f7f3eb"/>
-  <text x="56" y="253" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">商發署商業服務業（公開未揭露 N）</text>
-  <rect x="348" y="241" width="200" height="14" rx="4" fill="#ece6d8"/>
-  <rect x="348" y="241" width="71.6" height="14" rx="4" fill="#b45309"/>
-  <text x="560" y="254" font-size="14.5" font-weight="700" fill="#b45309" text-anchor="start">35.8%</text>
-  <text x="622" y="253" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">12.7% 規模化投預算＋23.1% 免費或試用</text>
+  <text x="56" y="253" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">商發署年鑑（公開未揭露 N）</text>
+  <text x="278" y="253" font-size="12" font-weight="400" fill="#0f766e" text-anchor="start">母體：商業服務業企業</text>
+  <text x="540" y="254" font-size="14.5" font-weight="700" fill="#b45309" text-anchor="start">35.8%</text>
+  <text x="600" y="253" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">12.7% 規模化投預算＋23.1% 免費或試用</text>
   <rect x="44" y="271" width="872" height="36" rx="6" fill="#fffdf9"/>
-  <text x="56" y="294" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">AIF 會員群調查（n=228，ICT 38.2%）</text>
-  <rect x="348" y="282" width="200" height="14" rx="4" fill="#ece6d8"/>
-  <rect x="348" y="282" width="95.6" height="14" rx="4" fill="#92400e"/>
-  <text x="560" y="295" font-size="14.5" font-weight="700" fill="#92400e" text-anchor="start">47.8%</text>
-  <text x="622" y="294" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">Ready+Scaling 合計；僅 6.6% 核心流程整合</text>
+  <text x="56" y="294" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">AIF 大調查（n=228）</text>
+  <text x="278" y="294" font-size="12" font-weight="400" fill="#0f766e" text-anchor="start">母體：AIF 會員群（ICT 38.2%）</text>
+  <text x="540" y="295" font-size="14.5" font-weight="700" fill="#92400e" text-anchor="start">47.8%</text>
+  <text x="600" y="294" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">Ready+Scaling 合計；僅 6.6% 核心流程整合</text>
   <rect x="44" y="312" width="872" height="36" rx="6" fill="#f7f3eb"/>
-  <text x="56" y="335" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">鄧白氏 Q4 動能（台灣子樣本 N 未公開）</text>
-  <rect x="348" y="323" width="200" height="14" rx="4" fill="#ece6d8"/>
-  <rect x="348" y="323" width="156.0" height="14" rx="4" fill="#1a2b44"/>
-  <text x="560" y="336" font-size="14.5" font-weight="700" fill="#1a2b44" text-anchor="start">78%</text>
-  <text x="622" y="335" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">跨過規劃試行；僅 9% 資料完全準備就緒</text>
+  <text x="56" y="335" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">鄧白氏 Q4 動能（台灣 N 未公開）</text>
+  <text x="278" y="335" font-size="12" font-weight="400" fill="#0f766e" text-anchor="start">母體：32 國企業網絡之台灣延伸樣本</text>
+  <text x="540" y="336" font-size="14.5" font-weight="700" fill="#1a2b44" text-anchor="start">78%</text>
+  <text x="600" y="335" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">跨過規劃試行；僅 9% 資料完全準備就緒</text>
   <rect x="44" y="353" width="872" height="36" rx="6" fill="#fffdf9"/>
-  <text x="56" y="376" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">金管會金融業普查（n=383 全母體）</text>
-  <rect x="348" y="364" width="200" height="14" rx="4" fill="#ece6d8"/>
-  <rect x="348" y="364" width="86.0" height="14" rx="4" fill="#0f766e"/>
-  <text x="560" y="377" font-size="14.5" font-weight="700" fill="#0f766e" text-anchor="start">43%</text>
-  <text x="622" y="376" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">本國銀行高達 87%；33 家啟動代理式 AI</text>
+  <text x="56" y="376" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">金管會金融業普查（n=383）</text>
+  <text x="278" y="376" font-size="12" font-weight="400" fill="#0f766e" text-anchor="start">母體：受監理金融機構暨周邊單位</text>
+  <text x="540" y="377" font-size="14.5" font-weight="700" fill="#0f766e" text-anchor="start">43%</text>
+  <text x="600" y="376" font-size="12" font-weight="400" fill="#5f5b54" text-anchor="start">本國銀行高達 87%；33 家啟動代理式 AI</text>
   <rect x="28" y="408" width="904" height="102" rx="10" fill="#fffdf9" stroke="#e4dfd6" stroke-width="1"/>
   <rect x="28" y="408" width="6" height="102" rx="3" fill="#1a2b44"/>
   <text x="44" y="430" font-size="12.5" font-weight="700" fill="#1a2b44" text-anchor="start">第三層｜公部門（地基剛立好）</text>

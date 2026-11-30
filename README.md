@@ -4,7 +4,7 @@
 
 ## 主題簡介
 
-本深度導讀以 `2026-11-30` 為資料基準日，交叉核對跨國研究與台灣政府、產研及監理機構之一手公開文件，拆解台灣個人、企業與政府三層之間看似矛盾的 AI 擴散速度與抽樣母體邊界：工作年齡人口個人 AI 使用率（15–64 歲於 2026 年 6 月達 33.8%，全球第 19 名）與知識工作者前瞻應用（WTI 22% 前瞻工作者，對照僅 17% 認為企業具清晰策略）顯著超前；企業端則依調查母體呈現強烈 M 型落差——10–199 人中小企業為 7.4%「已導入（含規劃中）」（不含 10 人以下微型企業）、商業服務業為 35.8% 應用（口徑受限單方來源，規模化投入預算僅佔全體 12.7%）、高數位化 AIF 會員樣本雖有 47.8% 處 Ready+Scaling 階段，實際整合進核心常規流程僅 6.6% 且 61.8% 屬脫管 Shadow AI、美商鄧白氏 2026 Q4 台灣延伸樣本僅 9% 資料完全就緒並呈現近 6 倍 ROI 落差，而全母體監理普查的 383 家金融機構與周邊單位則有 43% 導入（本國銀行達 87%，含 33 家代理式 AI 應用）；公部門方面，Oxford Insights 2025 政府 AI 準備度指數（2026 年 1 月修訂版）將台灣列於全球第 31 名，台灣已於 2026 年陸續施行《人工智慧基本法》與《人工智慧風險分類框架》，並落地南科 15MW 算力中心、逾 24 億 tokens 主權語料庫、AIEC 評測與 TryAI 沙盒，惟《國家人工智慧發展綱領》截至 2026 年 11 月底仍未見正式函頒定稿，且在已檢公開官方資料中尚未見全國各級政府統一深度導入率百分比統計。
+本深度導讀以 `2026-11-30` 為資料基準日，交叉核對跨國研究與台灣政府、產研及監理機構之一手公開文件，拆解台灣個人、企業與政府三層之間看似矛盾的 AI 擴散速度與抽樣母體邊界：工作年齡人口個人 AI 使用率（15–64 歲於 2026 年 6 月達 33.8%，全球第 19 名）與知識工作者前瞻應用（WTI 22% 前瞻工作者，對照僅 17% 認為企業具清晰策略）顯著超前；企業端則依調查母體呈現強烈 M 型落差——10–199 人中小企業為 7.4%「已導入（含規劃中）」（不含 10 人以下微型企業）、商業服務業為 35.8% 應用（口徑受限單方來源，規模化投入預算僅佔全體 12.7%）、高數位化 AIF 會員樣本雖有 47.8% 處 Ready+Scaling 階段，實際整合進核心常規流程僅 6.6% 且 61.8% 屬脫管 Shadow AI、美商鄧白氏 2026 Q4 台灣延伸樣本（台灣子樣本 N 未公開）僅 9% 資料完全就緒並呈現近 6 倍 ROI 落差，而全母體監理普查的 383 家金融機構與周邊單位則有 43% 導入（本國銀行達 87%；全體另有 33 家運用代理式 AI）；公部門方面，Oxford Insights 2025 政府 AI 準備度指數（2026 年 1 月修訂版）將台灣列於全球第 31 名，台灣已於 2026 年陸續施行《人工智慧基本法》與《人工智慧風險分類框架》，並落地南科 15MW 算力中心、逾 24 億 tokens 主權語料庫、AIEC 評測與 TryAI 沙盒，惟《國家人工智慧發展綱領》截至 2026 年 11 月底仍未見正式函頒定稿，且在已檢公開官方資料中尚未見全國各級政府統一深度導入率百分比統計。
 
 ## AI 製作聲明與模型分工
 
@@ -22,6 +22,7 @@
 | `index.html` | 導讀網頁（線上版：https://lushinshang.github.io/taiwan-ai-diffusion-2026/） |
 | `taiwan-ai-diffusion-2026.md` | 導讀 Markdown 原稿 |
 | `images/` | 封面與情境插畫（WebP，含 16:9／9:16 兩版）、Open Graph 分享圖（JPG）、3 組數據結構圖（SVG，桌面／手機兩版） |
+| `share_post.md` | 社群分享文（短版、長版） |
 | `README.md` | 本說明 |
 
 ## 原始素材
@@ -72,7 +73,7 @@
 - [金管會：《115 年金融業應用 AI 調查結果》新聞稿](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202610150002&dtable=News)、[附件一（調查結果摘要 PDF）](https://www.fsc.gov.tw/uploaddowndoc?file=news/202610151454070.pdf&filedisplay=%E6%96%B0%E8%81%9E%E7%A8%BF%E9%99%84%E4%BB%B6%E4%B8%80%E6%9C%AC%E6%9C%83%E5%B0%8D%E9%87%91%E8%9E%8D%E6%A5%AD%E8%80%85%E5%8F%8A%E5%91%A8%E9%82%8A%E5%96%AE%E4%BD%8D%E6%87%89%E7%94%A8AI%E4%B9%8B%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C%E6%91%98%E8%A6%81.pdf&flag=doc) 與 [附件二（業者應用情形實例 PDF）](https://www.fsc.gov.tw/uploaddowndoc?file=news/202610151454071.pdf&filedisplay=%E6%96%B0%E8%81%9E%E7%A8%BF%E9%99%84%E4%BB%B6%E4%BA%8C%E9%87%91%E8%9E%8D%E6%A5%AD%E8%80%85%E9%A1%98%E6%84%8F%E5%B0%8D%E5%A4%96%E8%AA%AA%E6%98%8E%E4%B9%8BAI%E6%87%89%E7%94%A8%E6%83%85%E5%BD%A2.pdf&flag=doc)（另見 [2024 年 6 月金融業運用 AI 指引](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202406200001&dtable=News)） — 官方來源（HTML／PDF）
 - [金管會：提列「金融業資安防護強化措施」（含審慎評估導入防禦性 AI）新聞稿](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202611260005&aplistdn=ou=news,ou=multisite,ou=chinese,ou=ap_root,o=fsc,c=tw&dtable=News) — 官方來源（HTML）
 - [經濟日報：玉山金控 GENIE 3.0 平台全面擁抱 Agent 報導](https://money.udn.com/money/story/5648/9815330) — 財經媒體（HTML）
-- [國泰金控：2026 技術年會宣告邁向 Agent First 新聞稿](https://www.cathayholdings.com/holdings/lastest_news/news_archive/newsarticle?newsID=uYwevRwHrUevaoq4sc48iQ) 與 [數位同事架構專題](https://www.cathayholdings.com/holdings/brand/fintech/ctc/trends/1205cid)（另見 [CIO Taiwan 報導](https://www.cio.com.tw/119970/)） — 官方企業新聞／專業媒體（HTML）
+- [國泰金控：2026 技術年會新聞稿](https://www.cathayholdings.com/holdings/lastest_news/news_archive/newsarticle?newsID=uYwevRwHrUevaoq4sc48iQ) 與 [數位同事架構專題](https://www.cathayholdings.com/holdings/brand/fintech/ctc/trends/1205cid)（另見 [CIO Taiwan 報導](https://www.cio.com.tw/119970/)） — 官方企業新聞／專業媒體（HTML）
 - [NVIDIA 台灣官方部落格：NVIDIA 與台積公司將 AI 導入晶圓廠推進半導體設計與製造](https://blogs.nvidia.com.tw/blog/nvidia-and-tsmc-bring-ai-into-fabs-to-advance-semiconductor-design-and-manufacturing/) — 企業一手來源（HTML）
 - [日月光投控：2026 高雄智慧城市展 AI 節能控制新聞稿](https://www.aseglobal.com/press-room-ch/2026-smart-city-exhibition) 與 [與 Ainos 合作導入 AI 氣味數位化新聞稿](https://www.aseglobal.com/press-room-ch/ainos-and-ase-partner-to-power-ai-scent-digitization-in-semiconductor-manufacturing) — 企業一手來源（HTML）
 - [衛福部：臺灣智慧醫療三大中心官方網站](https://aicenter.mohw.gov.tw/AC/mp-208.html) — 官方來源（HTML，含 2026-11-13 國際研討會公告）
